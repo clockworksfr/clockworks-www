@@ -1,0 +1,22 @@
+#home.home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* Set in the component background: url("/assets/bg.png"); */
+    background-size: cover;
+    height: 100vh;
+}
+
+#home img {
+    width: 27%;
+    margin: 0 0 10em 0;
+}
+
+#home h1 {
+    text-align: center;
+}
+
+#home .buttons {
+    display: flex;
+}

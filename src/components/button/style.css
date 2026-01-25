@@ -1,0 +1,23 @@
+button {
+    color: var(--cw-green);
+    border: none;
+    background: var(--cw-grey);
+    text-transform: uppercase;
+    font-family: Rubik, Helvetica, Arial, sans-serif;
+    padding: 20px 60px;
+    margin: 20px;
+    font-size: larger;
+    min-width: 250px;
+    cursor: pointer;
+}
+
+button.accent {
+    color: white;
+    background: var(--cw-orange);
+}
+
+button:disabled {
+    background: #aaaaaa;
+    color: #444444;
+    cursor: unset;
+}

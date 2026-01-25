@@ -1,0 +1,17 @@
+#contact.contact {
+    background: var(--cw-green);
+    padding: 100px 15%;
+}
+
+#contact.contact > div {
+    text-align: center;
+}
+
+#contact h2, #contact h3 {
+    color: white;
+}
+
+#contact h2 {
+    font-size: 36pt;
+    margin-left: 20px;
+}

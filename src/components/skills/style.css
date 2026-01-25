@@ -1,0 +1,18 @@
+.skills {
+    display: flex;
+    flex-direction: column;
+    padding: 200px 100px;
+}
+
+.skills > .row {
+    display: flex;
+    justify-content: center;
+}
+
+.skills > .row > div {
+    width: 25%;
+}
+
+.skills > .row > div > .hexagon {
+    margin: 0 15%;
+}

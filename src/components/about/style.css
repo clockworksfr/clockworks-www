@@ -1,0 +1,110 @@
+#about.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 1000px;
+    background: var(--cw-grey);
+    position: relative;
+    overflow: hidden;
+}
+
+#about .hexagon {
+    overflow: hidden;
+    visibility: hidden;
+    -webkit-transform: rotate(120deg);
+    -moz-transform: rotate(120deg);
+    -ms-transform: rotate(120deg);
+    -o-transform: rotate(120deg);
+    transform: rotate(120deg);
+    width: 500px;
+    height: 1000px;
+}
+
+#about .hexagon-in1 {
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    -webkit-transform: rotate(-60deg);
+    -moz-transform: rotate(-60deg);
+    -ms-transform: rotate(-60deg);
+    -o-transform: rotate(-60deg);
+    transform: rotate(-60deg);
+}
+
+#about .hexagon-in2 {
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: 27% 52%;
+    background-size: 168%;
+    /* Set in the component background-image: url(/assets/simon.jpg); */
+    visibility: visible;
+    -webkit-transform: rotate(-60deg);
+    -moz-transform: rotate(-60deg);
+    -ms-transform: rotate(-60deg);
+    -o-transform: rotate(-60deg);
+    transform: rotate(-60deg);
+}
+
+#about .line {
+    position: absolute;
+    width: 2030px;
+    height: 100%;
+}
+
+#about .line path {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+    transition: stroke-dashoffset 3.5s ease;
+}
+
+#about .line.animate path {
+    stroke-dashoffset: 0;
+}
+
+#about .line1 {
+    left: 50%;
+    top: 140px;
+}
+
+#about .line2 {
+    left: calc(50% + 90px);
+    top: 250px;
+}
+
+#about .line3 {
+    left: 50%;
+    top: 720px;
+}
+
+#about .line4 {
+    left: calc(50% - 395px);
+    top: 370px;
+}
+
+#about .lineText {
+    position: absolute;
+    color: var(--cw-green);
+    text-transform: uppercase;
+}
+
+#about .lineText1 {
+    left: calc(50% + 410px);
+    top: 130px;
+}
+
+#about .lineText2 {
+    left: calc(50% + 340px);
+    top: 600px;
+}
+
+#about .lineText3 {
+    top: 850px;
+    text-align: center;
+    width: 100%;
+}
+
+#about .lineText4 {
+    left: calc(50% - 680px);
+    top: 320px;
+}

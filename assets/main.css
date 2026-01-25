@@ -1,0 +1,55 @@
+/* App-wide styling */
+@import url('https://fonts.googleapis.com/css?family=Rubik');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+#app {
+    font-family: Rubik, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    --cw-green: #1A5F51;
+    --cw-orange: #D05427;
+    --cw-grey: #F2F2F2;
+}
+
+h1, h2 {
+    color: var(--cw-green);
+    font-weight: lighter;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: 48px;
+    margin: 10px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+a {
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: bolder;
+    color: var(--cw-green);
+}
+
+form input {
+    border: none;
+    font-size: xx-large;
+    margin: 20px;
+    padding: 20px;
+}
+
+form textarea {
+    border: none;
+    font-size: xx-large;
+    margin: 20px;
+    padding: 24px;
+}

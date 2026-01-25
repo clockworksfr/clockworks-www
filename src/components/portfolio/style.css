@@ -1,0 +1,23 @@
+#portfolio.portfolio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--cw-grey);
+    flex-wrap: wrap;
+    padding: 200px 0;
+    z-index: 2;
+    position: relative;
+}
+
+#portfolio.portfolio > img {
+    margin: 100px;
+    width: 20%;
+    max-height: 250px;
+    filter: grayscale(100%);
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+#portfolio.portfolio > img:hover {
+    filter: grayscale(0%);
+}

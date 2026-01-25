@@ -1,0 +1,40 @@
+.hexagon {
+    position: relative;
+}
+
+.hexagon > img {
+    position: absolute;
+    width: calc(100% / 3);
+    top: 20%;
+    left: calc(100% / 3);
+}
+
+.hexagon .title {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.hexagon .title path {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+    transition: stroke-dashoffset 2.5s ease;
+}
+
+.hexagon .title.animate path {
+    stroke-dashoffset: 0;
+}
+
+.hexagon .details {
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.hexagon .details:hover {
+    opacity: 1;
+    position: absolute;
+    top: 0;
+}

@@ -1,0 +1,24 @@
+#footer.footer {
+    padding: 50px 0 0 0;
+    background: var(--cw-grey);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #444444;
+}
+
+#footer .icons {
+    margin-top: 10px;
+    font-size: small;
+}
+
+#footer .additional {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-size: small;
+}
+
+#footer a {
+    color: #222222;
+}
