@@ -16,6 +16,21 @@ pub fn Skills() -> Element {
                 div {
                     Hexagon {
                         hexagon_title: vec![
+                            "Gestion de projet".to_string(),
+                            "& d'équipes".to_string()
+                        ],
+                        hexagon_details: vec![
+                            "Management d'équipe".to_string(),
+                            "Process & qualité".to_string(),
+                            "Scrum, Kanban".to_string(),
+                            "...".to_string()
+                        ],
+                        hexagon_icon: asset!("/assets/icons/scrum.svg")
+                    }
+                }
+                div {
+                    Hexagon {
+                        hexagon_title: vec![
                             "Développement Web".to_string()
                         ],
                         hexagon_details: vec![
@@ -60,6 +75,11 @@ pub fn Skills() -> Element {
                         hexagon_icon: asset!("/assets/icons/server.svg")
                     }
                 }
+            }
+            
+            // Deuxième rangée
+            div {
+                class: "row",
                 div {
                     Hexagon {
                         hexagon_title: vec![
@@ -74,11 +94,6 @@ pub fn Skills() -> Element {
                         hexagon_icon: asset!("/assets/icons/docker.svg")
                     }
                 }
-            }
-            
-            // Deuxième rangée
-            div {
-                class: "row",
                 div {
                     Hexagon {
                         hexagon_title: vec![
@@ -90,20 +105,6 @@ pub fn Skills() -> Element {
                             "...".to_string()
                         ],
                         hexagon_icon: asset!("/assets/icons/database.svg")
-                    }
-                }
-                div {
-                    Hexagon {
-                        hexagon_title: vec![
-                            "Gestion de projet".to_string()
-                        ],
-                        hexagon_details: vec![
-                            "Scrum".to_string(),
-                            "Agile".to_string(),
-                            "Kanban".to_string(),
-                            "...".to_string()
-                        ],
-                        hexagon_icon: asset!("/assets/icons/scrum.svg")
                     }
                 }
                 div {

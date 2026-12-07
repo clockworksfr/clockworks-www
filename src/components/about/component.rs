@@ -112,7 +112,7 @@ pub fn About() -> Element {
                 "data-aos": "fade-left",
                 "Simon Dupont"
                 br {}
-                "35 ans"
+                "36 ans"
             }
 
             // Line 2
@@ -137,6 +137,10 @@ pub fn About() -> Element {
             div { 
                 class: "lineText lineText2",
                 "data-aos": "fade-left",
+                "Head of Engineering"
+                br {}
+                "Gestion de projet & d'équipes"
+                br {}
                 "DevOps"
                 br {}
                 "Kubernetes, ArgoCD, Helm & more"
