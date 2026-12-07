@@ -28,7 +28,7 @@ COPY . .
 RUN dx bundle --release --platform web
 
 # ---- Runtime: serve the static bundle with nginx ----
-FROM nginx:1.29-alpine
+FROM nginx:1.30-alpine
 
 COPY .docker/deploy/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /app/target/dx/clockworks-www2/release/web/public /usr/share/nginx/html
